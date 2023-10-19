@@ -1,4 +1,4 @@
-Welcome to the rhitweaks wiki!
+Welcome to the RHITweaks wiki!
 
 Table of Contents
 * [Installation](Installation)
