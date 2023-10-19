@@ -1,0 +1,1 @@
+Use the issues tab on GitHub or the user support section on the Chrome Web Store to report problems.
