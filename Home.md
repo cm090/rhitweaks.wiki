@@ -1,7 +1,7 @@
 Welcome to the rhitweaks wiki!
 
 Table of Contents
-* Installation
+* [Installation](Installation)
 * Moodle tweaks
   * Custom colors
   * Timeline format
@@ -11,4 +11,3 @@ Table of Contents
 * Additional settings
   * Import and export
 * Reporting problems
-* Contributing
