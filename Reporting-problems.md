@@ -1,1 +1,1 @@
-Use the issues tab on GitHub or the user support section on the Chrome Web Store to report problems.
+Use the [issues](https://github.com/cm090/rhitweaks/issues) tab on GitHub or the [user support](https://chromewebstore.google.com/detail/boocpojecnmkjnapcfgfgejdglpamool/support) section on the Chrome Web Store to report a problem.
