@@ -1,0 +1,1 @@
+RHITweaks can be installed from the Chrome Web Store.
