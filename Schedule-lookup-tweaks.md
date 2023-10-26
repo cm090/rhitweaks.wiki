@@ -16,5 +16,8 @@ Set the table border color. Reset button defaults to `#808080`.
 
 # Additional tweaks
 
-## PrintListener
-Revert styling changes when pressing `Ctrl+P`
+## Print listener
+Revert styling changes for printing when pressing `Ctrl+P`
+
+## Course roster download
+Enter a course ID to save a copy of the class roster
