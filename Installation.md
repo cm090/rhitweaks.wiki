@@ -1,15 +1,15 @@
-RHITweaks can be installed from the Chrome Web Store.
+RHITweaks can be installed from the Chrome Web Store or from the releases page.
 
-### Requirements:
+### Requirements
 * Access to RHIT pages (student or staff)
 * Chromium browser (most except Safari and Firefox)
 
-### Chrome installation instructions:
+### Chrome installation instructions
 1. Visit the extension page for [Chrome](https://chromewebstore.google.com/detail/rhitweaks/boocpojecnmkjnapcfgfgejdglpamool) or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/rhitweaks/)
 2. Click the **Get** button
 3. Press **Add extension** in the popup dialog
 
-### Firefox installation instructions:
+### Firefox installation instructions
 *(Note: Firefox browsers do not support the color picker buttons. Enter HEX codes in the text boxes instead.)*
 1. Download the .xpi file from the [latest release](https://github.com/cm090/rhitweaks/releases/latest)
 2. Click **Continue to Installation** in the popup dialog, then click **Add**
