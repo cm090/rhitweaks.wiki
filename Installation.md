@@ -5,7 +5,7 @@ RHITweaks can be installed from the Chrome Web Store or from the releases page.
 * Chromium browser (most except Safari and Firefox)
 
 ### Chrome installation instructions
-1. Visit the extension page for [Chrome](https://chromewebstore.google.com/detail/rhitweaks/boocpojecnmkjnapcfgfgejdglpamool) or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/rhitweaks/)
+1. Visit the [extension page](https://chromewebstore.google.com/detail/rhitweaks/boocpojecnmkjnapcfgfgejdglpamool)
 2. Click the **Get** button
 3. Press **Add extension** in the popup dialog
 
