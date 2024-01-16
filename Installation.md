@@ -13,7 +13,6 @@ RHITweaks can be installed from the Chrome Web Store or from the releases page.
 *(Note: Firefox browsers do not support the color picker buttons. Enter HEX codes in the text boxes instead.)*
 1. Download the .xpi file from the [latest release](https://github.com/cm090/rhitweaks/releases/latest)
 2. Click **Continue to Installation** in the popup dialog, then click **Add**
-3. Go to `about:addons` and click the **3-dot icon** next to RHITweaks
-4. Open the **Permissions** tab and enable all the **Access your data** toggles
+3. When you toggle on a tweak, make sure to allow access to the requested sites (will show underneath the RHITweaks settings menu)
 
 **Remember to enable your tweaks by clicking on the extension icon**
