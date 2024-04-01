@@ -2,7 +2,7 @@ RHITweaks can be installed from the Chrome Web Store or from the releases page.
 
 ### Requirements
 * Access to RHIT pages (student or staff)
-* Chromium browser (most except Safari and Firefox)
+* Chromium or Firefox browser (most except Safari)
 
 ### Chrome installation instructions
 1. Visit the [extension page](https://chromewebstore.google.com/detail/rhitweaks/boocpojecnmkjnapcfgfgejdglpamool)
