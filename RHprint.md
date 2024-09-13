@@ -1,0 +1,1 @@
+The [RHprint](https://print.rhit.cf) service is integrated with this extension. It is a wrapper for the print server with a functional user interface. Learn more at [github.com/cm090/rhprint](https://github.com/cm090/rhprint).
