@@ -3,6 +3,7 @@
 ### [About the developer](https://link.canon.click/from/github)
 
 * **[Installation](Installation)**
+* **[Getting started](Getting-started)**
 * **[Moodle tweaks](Moodle-tweaks)**
   * [Custom colors](Moodle-tweaks#custom-colors)
   * [Timeline format](Moodle-tweaks#timeline-format)
