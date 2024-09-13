@@ -12,4 +12,5 @@ Table of Contents
 * [Banner web tweaks](Banner-web-tweaks)
 * [Additional settings](Additional-settings)
   * [Import and export](Additional-settings#import-and-export)
+* [RHprint](RHprint)
 * [Reporting problems](Reporting-problems)
