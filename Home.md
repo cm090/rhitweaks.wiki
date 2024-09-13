@@ -2,6 +2,7 @@ Welcome to the RHITweaks wiki!
 
 Table of Contents
 * [Installation](Installation)
+* [Getting started](Getting-started)
 * [Moodle tweaks](Moodle-tweaks)
   * [Custom colors](Moodle-tweaks#custom-colors)
   * [Timeline format](Moodle-tweaks#timeline-format)
