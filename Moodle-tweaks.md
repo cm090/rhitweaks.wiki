@@ -63,7 +63,9 @@ Features:
 Show quick resource buttons on dashboard page
 
 ## AdvancedSearch
-Press `Ctrl+K` or use the search button in the header to open the new interface
+~~Press `Ctrl+K` or use the search button in the header to open the new interface~~
+
+Disabled due to issues with newer versions of Bootstrap and jQuery
 
 Search for:
 * Pinned courses
